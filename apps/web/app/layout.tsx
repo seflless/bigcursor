@@ -35,10 +35,10 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             <footer className="shell mt-16 py-8 text-center text-base text-muted">
               Made with ❤️ by{' '}
               <a
-                href="https://decode.dev"
+                href="https://twitter.com/seflless"
                 className="font-medium text-ink underline underline-offset-4 transition-colors hover:text-accent"
               >
-                Decode
+                @seflless
               </a>
             </footer>
           </DemoAudioProvider>

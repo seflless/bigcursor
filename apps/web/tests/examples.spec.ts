@@ -8,7 +8,7 @@ test('homepage stacks compact scenes without tabs or removed marketing copy', as
     page.getByRole('heading', { level: 1, name: 'Examples', exact: true }),
   ).toBeVisible();
   await expect(page.getByRole('slider')).toHaveCount(0);
-  await expect(page.getByRole('contentinfo')).toHaveText('Made with ❤️ by Decode');
+  await expect(page.getByRole('contentinfo')).toHaveText('Made with ❤️ by @seflless');
   await expect(page.getByRole('contentinfo')).toHaveCSS('font-size', '16px');
   await expect(page.getByRole('contentinfo')).toHaveCSS('border-top-width', '0px');
   await expect(page.getByRole('contentinfo').getByRole('link')).toHaveCSS(
@@ -17,7 +17,7 @@ test('homepage stacks compact scenes without tabs or removed marketing copy', as
   );
   await expect(page.getByRole('contentinfo').getByRole('link')).toHaveAttribute(
     'href',
-    'https://decode.dev',
+    'https://twitter.com/seflless',
   );
   await expect(page.getByRole('link', { name: 'Getting started', exact: true })).toHaveAttribute(
     'href',
