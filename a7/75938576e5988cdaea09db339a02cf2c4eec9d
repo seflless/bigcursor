@@ -1,0 +1,21 @@
+apps/web/tests/examples.spec.ts
+  s_782afc4fb5d740::t_3674d716e79d85 11,20
+apps/web/app/layout.tsx
+  s_782afc4fb5d740::t_9b020f4f9668ed 38,41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a775938576e5988cdaea09db339a02cf2c4eec9d",
+  "prompts": {},
+  "sessions": {
+    "s_782afc4fb5d740": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23724-420b-7c11-9a5e-4e94f2dc1984",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Francois Laberge <francoislaberge@gmail.com>"
+    }
+  }
+}
